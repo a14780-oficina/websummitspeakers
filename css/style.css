@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    background: #f3f4f6;
+    color: #172033;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 24px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input,
+select,
+button {
+    font: inherit;
+    padding: 10px;
+    margin: 6px 0;
+    max-width: 100%;
+}
+
+.grelha {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 16px;
+}
+
+.cartao {
+    background: white;
+    padding: 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+}
+
+.cartao h2 {
+    font-size: 1.25rem;
+    margin-top: 0;
+}
+
+:focus-visible {
+    outline: 3px solid #2563eb;
+}
