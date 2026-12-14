@@ -58,6 +58,10 @@ Durante o desenvolvimento foram utilizados vários conceitos:
 3. Abrir o ficheiro `oradores.html` no navegador.
 4. Utilizar a pesquisa e os filtros disponíveis.
 
+## 🔗 Aceder ao projeto
+
+[Ver página dos Oradores](oradores.html)
+
 ## 👨‍💻 Autor
 
 Projeto desenvolvido no âmbito do curso de **Gestão e Programação de Sistemas Informáticos (GPSI)**.
