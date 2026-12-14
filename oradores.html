@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Summit - Oradores</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/oradores.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Oradores do Web Summit</h1>
+    <label for="pesquisa">Pesquisar por nome</label>
+    <input type="search" id="pesquisa" placeholder="Nome">
+    <label for="tema">Área temática</label>
+    <select id="tema">
+      <option value="">Todas as áreas</option>
+      <option value="IA">Inteligência Artificial</option>
+      <option value="Web">Web</option>
+      <option value="Cibersegurança">Cibersegurança</option>
+    </select>
+    <button id="limpar" type="button">Limpar filtros</button>
+    <p id="total" role="status"></p>
+    <div id="lista" class="grelha"></div>
+  </main>
+</body>
+</html>
